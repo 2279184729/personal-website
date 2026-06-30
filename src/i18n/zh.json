@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "skills": "技能",
+    "projects": "项目",
+    "experience": "经历",
+    "contact": "联系"
+  },
+  "hero": {
+    "greeting": "你好，我是",
+    "name": "你的名字",
+    "roles": ["全栈开发者", "产品思考者", "开源贡献者", "UI/UX 爱好者"],
+    "description": "热衷于构建优雅、高性能的数字产品。相信代码不仅是工具，更是表达思想的媒介。",
+    "cta_projects": "查看作品",
+    "cta_contact": "联系我"
+  },
+  "about": {
+    "title": "关于我",
+    "content": "我是一名充满热情的开发者，专注于创造兼具美学与功能性的产品。我相信好的产品源于对用户需求的深刻理解和对技术实现的精益求精。",
+    "location": "中国",
+    "status": "开放合作"
+  },
+  "skills": {
+    "title": "技术栈",
+    "frontend": "前端开发",
+    "backend": "后端开发",
+    "tools": "工具 & 平台",
+    "languages": "编程语言"
+  },
+  "projects": {
+    "title": "项目作品",
+    "viewProject": "查看项目",
+    "viewCode": "源代码"
+  },
+  "experience": {
+    "title": "工作经历",
+    "present": "至今"
+  },
+  "contact": {
+    "title": "联系我",
+    "name": "姓名",
+    "namePlaceholder": "你的名字",
+    "email": "邮箱",
+    "emailPlaceholder": "your@email.com",
+    "message": "消息",
+    "messagePlaceholder": "你好，我想聊聊...",
+    "send": "发送消息",
+    "success": "消息已发送！感谢你的联系。",
+    "or": "或通过以下方式找到我"
+  },
+  "footer": {
+    "copyright": "© 2026 保留所有权利。",
+    "builtWith": "用 ❤️ 和 React 构建"
+  }
+}
